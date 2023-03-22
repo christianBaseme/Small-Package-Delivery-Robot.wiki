@@ -12,6 +12,7 @@ The goal for this was to create a robot that can function with little help from 
 Implementation
 Overview
 
+
 Figure 1: completed car/robot, with bluetooth module on, 
 
 
