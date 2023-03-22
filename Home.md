@@ -13,7 +13,8 @@ My initial project was a checkout system however the project was not approved. M
 The goal for this was to create a robot that can function with little help from the human being as much as possible. The idea is given how prone human beings are to destruction it will be great to create tools that can function independently. And for this project using the ultrasonic sensor seemed a great idea to achieve the goal. For future I was intending to also add cameras, possibly replace the bluetooth functionality with wifi, IR (Infrared) sensor for motion detection. Am using “was” instead of “am” because these goals were set at the beginning of the project, and as I gain more knowledge on hardware and embedded systems my goals have been shifting.
 ## Implementation
 Overview
-![](https://1drv.ms/f/s!AlA9kwteLYpG8DRvNBFjtVRHmkcY?e=SFODWh)
+
+![image](https://user-images.githubusercontent.com/111912353/227049570-3a422321-e35c-45ee-b935-78cd68e3771a.png)
 
 Figure 1: completed car/robot, with bluetooth module on, 
 
