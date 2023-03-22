@@ -19,6 +19,9 @@ Overview
 Figure 1: completed car/robot, with bluetooth module on, 
 
 
+![image](https://user-images.githubusercontent.com/111912353/227049979-edcb9e59-7d4d-4d2a-a34a-1a0809e18992.png)
+
+
 Figure 3a): completed car/robot
 ### Component connection and communication
 The robot was made up of four wheels, each wheel connected to a DC Motor. Then the DC motors were connected each to the L293D H driver. The L293D has 8 pins; two in the middle on both sides are connected ground while two on the ends are connected to enable, and VSS on the right and VCC on the left. VSS is connected to the 9v and the VCC is connected to the 5v. Look in the hardware section for a detailed figure. The rest are for connection for input voltage and output voltage. The input is connected to the microcontroller while the output is connected to the dc motors. The dc motors have two wires connected to it as seen in the picture. Both of these wires are connected to the L293D output voltage.The wires can function both ways. For movement/rotation the one wire is set to ground while the other is set to VCC. When the movement is desired to be reversed then the connections are reversed. Of Course you cannot disconnect and connect every time you want to change the direction of a moving car/robot. So using the microcontroller atmega328p i changed the direction of the rotation by setting the pin connected to the input corresponding to the output voltage. Go to figure 6 for a clear picture. In the software section the used functions for manipulation of the wheels are given.
