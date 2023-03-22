@@ -1,8 +1,8 @@
-Welcome to the Small-Package-Delivery-Robot wiki!
+# Welcome to the Small-Package-Delivery-Robot wiki!
 
-# Small Distance Small Package Delivery Robot
-# Christian Baseme
-# 12/08/2022 ECE:3360 Embedded System
+Small Distance Small Package Delivery Robot
+Christian Baseme
+12/08/2022 ECE:3360 Embedded System
 
 # Introduction
 ## Motivation and background 
