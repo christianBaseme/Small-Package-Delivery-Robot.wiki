@@ -24,9 +24,12 @@ Figure 1: completed car/robot, with bluetooth module on,
 
 Figure 3a): completed car/robot
 ### Component connection and communication
+![image](https://user-images.githubusercontent.com/111912353/227050146-79e9e35b-3cef-4204-9dde-d7fbb2259d2e.png)
+
 The robot was made up of four wheels, each wheel connected to a DC Motor. Then the DC motors were connected each to the L293D H driver. The L293D has 8 pins; two in the middle on both sides are connected ground while two on the ends are connected to enable, and VSS on the right and VCC on the left. VSS is connected to the 9v and the VCC is connected to the 5v. Look in the hardware section for a detailed figure. The rest are for connection for input voltage and output voltage. The input is connected to the microcontroller while the output is connected to the dc motors. The dc motors have two wires connected to it as seen in the picture. Both of these wires are connected to the L293D output voltage.The wires can function both ways. For movement/rotation the one wire is set to ground while the other is set to VCC. When the movement is desired to be reversed then the connections are reversed. Of Course you cannot disconnect and connect every time you want to change the direction of a moving car/robot. So using the microcontroller atmega328p i changed the direction of the rotation by setting the pin connected to the input corresponding to the output voltage. Go to figure 6 for a clear picture. In the software section the used functions for manipulation of the wheels are given.
 
 
+![image](https://user-images.githubusercontent.com/111912353/227050208-21e29247-a983-4599-bdff-b39a8ed92451.png)
 
 Figure 3b): component connection, circuit view.
 Note the hm-10 is only written in words but not shown in the diagram
@@ -38,30 +41,50 @@ Then to achieve communication from human to the robot:  the bluetooth module whi
 ### Hardware: 
 Bluetooth module
 
+![image](https://user-images.githubusercontent.com/111912353/227050323-73c62699-a9af-4253-ab72-e0dc0ae43313.png)
+![image](https://user-images.githubusercontent.com/111912353/227050355-8c912092-0658-475f-8986-5d587c3b21c9.png)
+
 Figure 4: Bluetooth modules, on the left is the HC-05 and on the right is the HM-10
 The HC-05 is compatible with android devices while HM-10 is compatible with iOS devices. At first I bought the hc-05 module then found out that it was compatible with iOS so I had to borrow an android device from a friend. Then went on and bought the hm-10. I ended up using both since the PIN connections were similar. One difference is that HC-05 did not function when connected to 3.3v while HM-10 works well. However this capability of using low energy is what makes it compatible with iOS according to the BLE app store details. BLE is the iOS app that I use for bluetooth communication. For the android there are several, you just have to type in play store search “bluetooth control” and then select the app that works best for you.
 
 
 DC Motors 
 
+![image](https://user-images.githubusercontent.com/111912353/227050426-be663445-2cfa-4b32-9c40-a9d9d6694343.png)
+
 Figure 5 a): Wheels and DC Motors
+
+![image](https://user-images.githubusercontent.com/111912353/227050479-3f0a71aa-2d69-4e6f-8b89-db74211845d9.png)
+
 
 Figure 5 b): Wheel connected to dc motor
 L293D
 
+![image](https://user-images.githubusercontent.com/111912353/227050528-f8e59404-f38c-472c-a6b7-78b209db2488.png)
+
+
 Figure 6: L293D with pin connection mapping shown, photo credit goes to microcontrollerslab.com
 Breadboard
 
+![image](https://user-images.githubusercontent.com/111912353/227050572-b722e492-1526-4038-b935-fa097716e6c0.png)
+
+
 Figure 7: breadboard used for circuit connection
 Batteries
+
+![image](https://user-images.githubusercontent.com/111912353/227050632-cd593d0a-21c4-449f-bb60-e4ae150924e5.png)
+
 
 Figure 7: rechargeable batteries each 3.7v, all were used to run the car/robot. Thus the car was supplied with 14.8 v
  I increased the voltage after releasing that everytime the voltage was low the wheels were not moving. 
 
 
 
+![image](https://user-images.githubusercontent.com/111912353/227050673-65129b4a-d6aa-45e9-83c4-7f0c5638e332.png)
 
 Figure 8: schematic 1
+
+![image](https://user-images.githubusercontent.com/111912353/227050698-f0397f00-fc96-4a60-a3be-2b357fc1fd38.png)
 
 
 Figure 8: schematic 2
@@ -78,13 +101,19 @@ void moveForward(), void moveBackwards(), void turnRight(), void turnLeft(), and
 
 ### Experiment 1:
 
+![image](https://user-images.githubusercontent.com/111912353/227050748-e3b2ea50-cd5c-47a7-a4dd-73b0cda78fbc.png)
+
 Figure 9: Initial setup during the the 
 The initial setup was programmed using the arduino ide, but since we had to use the c program and little experience the motor shield driver got rid of it. One of the problems was that one of the wheels was not moving. And I could figure out the problem, however after dismantling it I realized it possibly because of the power. 
 ### Experiment 2;
 
+![image](https://user-images.githubusercontent.com/111912353/227050796-26fbee39-b222-4aa5-bd90-7d17c23cefc4.png)
+
 Figure 10: microcontroller with the ultrasonic sensor
 Here I was testing the ultrasonic separately but unfortunately it never worked. With time running out I decided to pivot to a car that can only be controlled via bluetooth without the obstacle avoidance. Nothing much changed since with humans in control the car cannot bump into anything. However obstacle avoidance functionality I thought was something cool to include as people are prone to distraction.
-Results
+### Results
+
+![image](https://user-images.githubusercontent.com/111912353/227050928-11e1e677-1033-4796-ab9b-91b56fa23270.png)
 
 Figure 11: Final product
 As you can see there are two bluetooth modules, I used both of them interchangeably. Also in this diagram I am using four 3.7v batteries.
